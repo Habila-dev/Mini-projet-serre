@@ -23,7 +23,6 @@ Si un capteur donne une valeur impossible, le programme ne plante pas : il note 
 ├── exemples/
 │   └── journal_exemple.log
 ├── main.cpp
-├── .gitignore
 └── README.md
 ```
 
